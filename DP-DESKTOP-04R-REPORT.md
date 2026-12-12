@@ -163,7 +163,7 @@ up/down=24/16 wins/losses=35/5 agree=32/8
 
 结论：
 
-- tracked diff：56 个文件，13,016 insertions，3,171 deletions。
+- tracked diff：56 个文件，13,018 insertions，3,171 deletions。
 - 其中 Desktop 内 9 个；非 Desktop 47 个。
 - `git diff --name-only` 与 `git diff -w --name-only` 都是 56 个文件；**没有任何文件是纯空白/格式化差异**，每个非 Desktop 文件都有 substantive diff。
 - 本轮只在 `desktop/` 内运行 `cargo fmt --all`。根 `Cargo.toml` 的 `exclude = ["desktop"]` 使 Desktop 不属于根 workspace，因此本轮 formatter 没有格式化 `crates/core` / `crates/cli`。
@@ -248,11 +248,11 @@ uia-research-tree.txt      CF7C394BCAC966ECE916B65395B8D4531854A189FBF173C0F011C
 uia-research-summary.json  18264B643467D653CA680C17D2A13326301B78D3E096E0B16E29CDDE9795B5BD
 capture.ps1                CA43B9A4428BB9D92A7F691425C3EAACA65714EE4D1727841BBC75445E3A9F6D
 dump-uia.ps1               1AEC12A6F24D3E58426E6030D45F067126D891F46BC5C2B450D451E2DFC05959
-Release binary             2E34318351CA12A34D524389A710CA93313DF8141F2FD813D2D0B658D173E6A5
-shadow_trades.jsonl        275ADE9727336A6F9235E00C45AAFF263764095B3E7C71F7719C9631F4F9B344
+Release binary（未发布）    2E34318351CA12A34D524389A710CA93313DF8141F2FD813D2D0B658D173E6A5
+shadow_trades.jsonl（未发布） 275ADE9727336A6F9235E00C45AAFF263764095B3E7C71F7719C9631F4F9B344
 ```
 
-上表是公开仓库 blob 的逐字节结果（仓库已设 `core.autocrlf=false`，文本按 LF 发布）；`RELEASE-BINARY.txt` 同时记录正式二进制与账本哈希。下载工具 `curl.exe` 在第三次请求时被对端重置，最终核对改用 `Invoke-WebRequest -OutFile` 逐文件下载。
+上表是公开仓库 blob 的逐字节结果（仓库已设 `core.autocrlf=false`，文本按 LF 发布）；`RELEASE-BINARY.txt` 同时记录正式二进制与账本哈希。下载工具 `curl.exe` 在第三次请求时被对端重置，最终核对改用 `Invoke-WebRequest -OutFile` 逐文件下载。使用 commit-pinned raw URL 绕过 `main` 分支 CDN 缓存后，12/12 个公开文件的 SHA256 与大小全部与 `MANIFEST.csv` 一致，`MANIFEST.csv` 自身下载结果也与本地副本一致。
 
 公开仓库：`https://github.com/linx2568/dp-desktop-04r-evidence`。
 
