@@ -1,0 +1,28 @@
+Window | name='deep-prediction · 只读监控' | id='' | rect=189,-19,2182,1406 | enabled=True | 
+Button | name='运行回测' | id='' | rect=2214,618,110,39 | enabled=True | InvokePattern
+RadioButton | name='5.00 U' | id='' | rect=1377,619,75,36 | enabled=True | 
+RadioButton | name='2.00 U' | id='' | rect=1296,619,75,36 | enabled=True | 
+RadioButton | name='1.00 U' | id='' | rect=1216,619,74,36 | enabled=True | 
+RadioButton | name='Blind' | id='' | rect=1039,619,69,36 | enabled=True | 
+RadioButton | name='Degraded' | id='' | rect=929,619,104,36 | enabled=True | 
+RadioButton | name='Full' | id='' | rect=854,619,69,36 | enabled=True | 
+RadioButton | name='15m' | id='' | rect=659,619,69,36 | enabled=True | 
+RadioButton | name='5m' | id='' | rect=584,619,69,36 | enabled=True | 
+Button | name='清除研究范围' | id='' | rect=566,525,146,39 | enabled=True | InvokePattern
+Text | name='来自 Shadow 账本第 532 行 · signal 04:29:20 CST · side Up' | id='' | rect=566,334,1728,32 | enabled=True | 
+Text | name='范围 04:25:00 → 04:30:00 CST（300 秒）' | id='' | rect=566,278,1728,32 | enabled=True | 
+Text | name='目标窗口 btc-updown-5m-1797020700 · 12-12 04:25 CST' | id='' | rect=566,222,1728,32 | enabled=True | 
+StatusBar | name='来自 Shadow' | id='' | rect=2163,167,131,27 | enabled=True | 
+Button | name='刷新' | id='' | rect=2240,45,84,39 | enabled=True | InvokePattern
+Button | name='运行回测' | id='' | rect=2112,45,110,39 | enabled=True | InvokePattern
+Text | name='当前页面 · 策略与回测' | id='' | rect=536,41,197,45 | enabled=True | 
+Group | name='' | id='' | rect=221,149,257,743 | enabled=True | 
+Button | name='诊断' | id='' | rect=221,835,257,57 | enabled=True | InvokePattern
+Button | name='Live' | id='' | rect=221,723,257,57 | enabled=True | InvokePattern
+Button | name='Shadow' | id='' | rect=221,660,257,57 | enabled=True | InvokePattern
+Button | name='策略与回测' | id='' | rect=221,548,257,57 | enabled=True | InvokePattern
+Button | name='窗口回放' | id='' | rect=221,436,257,57 | enabled=True | InvokePattern
+Button | name='数据全景' | id='' | rect=221,373,257,56 | enabled=True | InvokePattern
+Button | name='采集与存储' | id='' | rect=221,310,257,57 | enabled=True | InvokePattern
+Button | name='总览' | id='' | rect=221,198,257,56 | enabled=True | InvokePattern
+Button | name='收缩侧栏' | id='' | rect=394,47,84,39 | enabled=True | InvokePattern

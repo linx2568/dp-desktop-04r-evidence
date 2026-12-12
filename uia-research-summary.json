@@ -1,0 +1,39 @@
+{
+  "label": "research",
+  "pid": 31328,
+  "window_name": "deep-prediction · 只读监控",
+  "nodes": 28,
+  "named_nodes": 27,
+  "invokable_nodes": 13,
+  "control_types": {
+    "Text": 4,
+    "Window": 1,
+    "Group": 1,
+    "RadioButton": 8,
+    "Button": 13,
+    "StatusBar": 1
+  },
+  "key_checks": {
+    "cohort_legacy": false,
+    "cohort_post": false,
+    "research_target": true,
+    "research_range": true,
+    "research_source": true,
+    "research_scope": true,
+    "open_in_replay": false,
+    "analyze_in_research": false
+  },
+  "matched_names": {
+    "cohort_legacy": [],
+    "cohort_post": [],
+    "research_target": [
+      "目标窗口 btc-updown-5m-1797020700 · 12-12 04:25 CST"
+    ],
+    "research_range": [
+      "范围 04:25:00 → 04:30:00 CST（300 秒）"
+    ],
+    "research_source": [
+      "来自 Shadow 账本第 532 行 · signal 04:29:20 CST · side Up"
+    ]
+  }
+}

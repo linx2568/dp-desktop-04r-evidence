@@ -1,0 +1,5 @@
+Release binary: <REPO_ROOT>/desktop/target/release/deep-prediction-desktop.exe
+Bytes: 27825664
+SHA256: 2E34318351CA12A34D524389A710CA93313DF8141F2FD813D2D0B658D173E6A5
+Build: cargo build --release
+Window: deep-prediction · 只读监控 (Offline)

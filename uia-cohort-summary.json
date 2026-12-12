@@ -1,0 +1,38 @@
+{
+  "label": "cohort",
+  "pid": 31328,
+  "window_name": "deep-prediction · 只读监控",
+  "nodes": 63,
+  "named_nodes": 60,
+  "invokable_nodes": 39,
+  "control_types": {
+    "Table": 2,
+    "Button": 14,
+    "StatusBar": 3,
+    "Group": 1,
+    "Text": 10,
+    "DataItem": 32,
+    "Window": 1
+  },
+  "key_checks": {
+    "cohort_legacy": true,
+    "cohort_post": true,
+    "research_target": false,
+    "research_range": false,
+    "research_source": false,
+    "research_scope": false,
+    "open_in_replay": true,
+    "analyze_in_research": true
+  },
+  "matched_names": {
+    "cohort_legacy": [
+      "Legacy cohort 1–531"
+    ],
+    "cohort_post": [
+      "Post-Gate cohort 532–571"
+    ],
+    "research_target": [],
+    "research_range": [],
+    "research_source": []
+  }
+}

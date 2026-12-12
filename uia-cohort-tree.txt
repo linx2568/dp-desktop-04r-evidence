@@ -1,0 +1,63 @@
+Window | name='deep-prediction · 只读监控' | id='' | rect=189,-19,2182,1406 | enabled=True | 
+StatusBar | name='不交易' | id='' | rect=2216,3611,78,27 | enabled=True | 
+Button | name='Analyze in Research' | id='' | rect=741,2486,196,39 | enabled=True | InvokePattern
+Button | name='Open in Replay' | id='' | rect=566,2486,163,39 | enabled=True | InvokePattern
+StatusBar | name='Shadow 模拟' | id='' | rect=2163,2431,131,27 | enabled=True | 
+Table | name='' | id='' | rect=566,1200,1728,1144 | enabled=True | 
+DataItem | name='行 556 · 窗口 Start (CST) 12-12 16:00 · Signal 16:04:00 · Side DOWN · Winner DOWN · 结算 已结算 · 250ms 模拟 filled · 0.582258 U · 1000ms 模拟 filled · 0.557937 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,2299,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 555 · 窗口 Start (CST) 12-12 15:55 · Signal 15:59:39 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.746428 U · 1000ms 模拟 filled · 0.746428 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,2255,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 554 · 窗口 Start (CST) 12-12 14:45 · Signal 14:49:20 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.777273 U · 1000ms 模拟 filled · 0.777273 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,2211,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 553 · 窗口 Start (CST) 12-12 14:40 · Signal 14:44:42 · Side UP · Winner DOWN · 结算 已结算 · 250ms 模拟 filled · -1.000000 U · 1000ms 模拟 filled · -1.000000 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,2167,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 552 · 窗口 Start (CST) 12-12 14:25 · Signal 14:29:42 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.746428 U · 1000ms 模拟 filled · 0.687931 U · agree 否 · 数据质量 字段完整 · disagree' | id='' | rect=567,2123,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 551 · 窗口 Start (CST) 12-12 14:00 · Signal 14:04:05 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.388028 U · 1000ms 模拟 filled · 0.388028 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,2079,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 550 · 窗口 Start (CST) 12-12 13:50 · Signal 13:54:27 · Side DOWN · Winner DOWN · 结算 已结算 · 250ms 模拟 filled · 0.746428 U · 1000ms 模拟 filled · 0.809259 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,2035,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 549 · 窗口 Start (CST) 12-12 13:20 · Signal 13:24:21 · Side DOWN · Winner UP · 结算 已结算 · 250ms 模拟 filled · -1.000000 U · 1000ms 模拟 filled · -1.000000 U · agree 否 · 数据质量 字段完整 · disagree' | id='' | rect=567,1991,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 548 · 窗口 Start (CST) 12-12 13:10 · Signal 13:14:04 · Side DOWN · Winner DOWN · 结算 已结算 · 250ms 模拟 filled · 0.534375 U · 1000ms 模拟 filled · 0.511539 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1947,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 547 · 窗口 Start (CST) 12-12 12:20 · Signal 12:24:43 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.607377 U · 1000ms 模拟 filled · 0.607377 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1903,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 546 · 窗口 Start (CST) 12-12 12:00 · Signal 12:04:32 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.876923 U · 1000ms 模拟 filled · 0.777273 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1859,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 545 · 窗口 Start (CST) 12-12 11:20 · Signal 11:24:43 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.746428 U · 1000ms 模拟 filled · 0.746428 U · agree 否 · 数据质量 字段完整 · disagree' | id='' | rect=567,1815,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 544 · 窗口 Start (CST) 12-12 11:15 · Signal 11:19:10 · Side DOWN · Winner DOWN · 结算 已结算 · 250ms 模拟 no_match · 1000ms 模拟 no_match · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1771,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 543 · 窗口 Start (CST) 12-12 11:05 · Signal 11:09:42 · Side DOWN · Winner DOWN · 结算 已结算 · 250ms 模拟 filled · 0.746428 U · 1000ms 模拟 filled · 0.746428 U · agree 否 · 数据质量 字段完整 · disagree' | id='' | rect=567,1727,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 542 · 窗口 Start (CST) 12-12 10:45 · Signal 10:49:02 · Side DOWN · Winner DOWN · 结算 已结算 · 250ms 模拟 filled · 0.746428 U · 1000ms 模拟 filled · 0.746428 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1683,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 541 · 窗口 Start (CST) 12-12 10:30 · Signal 10:34:15 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.607377 U · 1000ms 模拟 no_match · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1639,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 540 · 窗口 Start (CST) 12-12 10:25 · Signal 10:29:21 · Side DOWN · Winner UP · 结算 已结算 · 250ms 模拟 filled · -1.000000 U · 1000ms 模拟 filled · -1.000000 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1595,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 539 · 窗口 Start (CST) 12-12 08:50 · Signal 08:54:38 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.716667 U · 1000ms 模拟 filled · 0.447059 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1551,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 538 · 窗口 Start (CST) 12-12 08:35 · Signal 08:39:24 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.447059 U · 1000ms 模拟 filled · 0.407142 U · agree 否 · 数据质量 字段完整 · disagree' | id='' | rect=567,1507,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 537 · 窗口 Start (CST) 12-12 07:55 · Signal 07:59:01 · Side DOWN · Winner DOWN · 结算 已结算 · 250ms 模拟 filled · 0.407142 U · 1000ms 模拟 filled · 0.467910 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1463,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 536 · 窗口 Start (CST) 12-12 07:50 · Signal 07:54:05 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.194578 U · 1000ms 模拟 filled · 0.194578 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1419,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 535 · 窗口 Start (CST) 12-12 07:15 · Signal 07:19:15 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.351370 U · 1000ms 模拟 filled · 0.351370 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1375,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 534 · 窗口 Start (CST) 12-12 06:10 · Signal 06:14:21 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.687931 U · 1000ms 模拟 filled · 0.687931 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1331,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 533 · 窗口 Start (CST) 12-12 04:55 · Signal 04:59:09 · Side UP · Winner DOWN · 结算 已结算 · 250ms 模拟 filled · -1.000000 U · 1000ms 模拟 filled · -1.000000 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1287,1726,44 | enabled=True | InvokePattern
+DataItem | name='行 532 · 窗口 Start (CST) 12-12 04:25 · Signal 04:29:20 · Side UP · Winner UP · 结算 已结算 · 250ms 模拟 filled · 0.407142 U · 1000ms 模拟 filled · 0.407142 U · agree 是 · 数据质量 字段完整 · agree' | id='' | rect=567,1243,1726,44 | enabled=True | InvokePattern
+Button | name='后页 ›' | id='' | rect=904,1149,86,39 | enabled=True | InvokePattern
+Button | name='‹ 前页' | id='' | rect=566,1149,86,39 | enabled=True | InvokePattern
+Table | name='' | id='' | rect=566,773,1728,352 | enabled=True | 
+DataItem | name='指标 模拟净 PnL (USDC) · 250ms 轨道 13.030844 · 1000ms 轨道 11.084007' | id='' | rect=567,1080,1726,44 | enabled=True | 
+DataItem | name='指标 Losses · 250ms 轨道 5 · 1000ms 轨道 5' | id='' | rect=567,1036,1726,44 | enabled=True | 
+DataItem | name='指标 Wins · 250ms 轨道 33 · 1000ms 轨道 31' | id='' | rect=567,992,1726,44 | enabled=True | 
+DataItem | name='指标 Stale · 250ms 轨道 0 · 1000ms 轨道 0' | id='' | rect=567,948,1726,44 | enabled=True | 
+DataItem | name='指标 Unhealthy · 250ms 轨道 1 · 1000ms 轨道 0' | id='' | rect=567,904,1726,43 | enabled=True | 
+DataItem | name='指标 No match · 250ms 轨道 1 · 1000ms 轨道 4' | id='' | rect=567,860,1726,44 | enabled=True | 
+DataItem | name='指标 Filled · 250ms 轨道 38 · 1000ms 轨道 36' | id='' | rect=567,816,1726,44 | enabled=True | 
+Text | name='重复 slug 0 条' | id='' | rect=2042,609,108,69 | enabled=True | 
+Text | name='direction_agree 32 是 / 8 否' | id='' | rect=1840,609,141,69 | enabled=True | 
+Text | name='Side → Winner 35 胜 / 5 负' | id='' | rect=1638,609,141,69 | enabled=True | 
+Text | name='UP / DOWN 24 / 16' | id='' | rect=1469,609,108,69 | enabled=True | 
+Text | name='Pending 0' | id='' | rect=1300,609,108,69 | enabled=True | 
+Text | name='Settled 40' | id='' | rect=1131,609,108,69 | enabled=True | 
+Text | name='新版记录 40 条' | id='' | rect=962,609,108,69 | enabled=True | 
+Text | name='Post-Gate cohort 532–571' | id='' | rect=764,609,137,69 | enabled=True | 
+Text | name='Legacy cohort 1–531' | id='' | rect=590,609,113,69 | enabled=True | 
+StatusBar | name='Post-Gate · 逐条' | id='' | rect=2138,401,156,27 | enabled=True | 
+Button | name='刷新' | id='' | rect=2240,45,84,39 | enabled=True | InvokePattern
+Text | name='当前页面 · Shadow' | id='' | rect=536,41,158,45 | enabled=True | 
+Group | name='' | id='' | rect=221,149,257,743 | enabled=True | 
+Button | name='诊断' | id='' | rect=221,835,257,57 | enabled=True | InvokePattern
+Button | name='Live' | id='' | rect=221,723,257,57 | enabled=True | InvokePattern
+Button | name='Shadow' | id='' | rect=221,660,257,57 | enabled=True | InvokePattern
+Button | name='策略与回测' | id='' | rect=221,548,257,57 | enabled=True | InvokePattern
+Button | name='窗口回放' | id='' | rect=221,436,257,57 | enabled=True | InvokePattern
+Button | name='数据全景' | id='' | rect=221,373,257,56 | enabled=True | InvokePattern
+Button | name='采集与存储' | id='' | rect=221,310,257,57 | enabled=True | InvokePattern
+Button | name='总览' | id='' | rect=221,198,257,56 | enabled=True | InvokePattern
+Button | name='收缩侧栏' | id='' | rect=394,47,84,39 | enabled=True | InvokePattern
